@@ -1,0 +1,61 @@
+{
+  "menu": [
+    {
+      "item no": 1001,
+      "item name": "Radioactive Ramen Burger",
+      "price": 249,
+      "heat": 3,
+      "tag": "chef's chaos"
+    },
+    {
+      "item no": 1002,
+      "item name": "Electric Blue Slushie",
+      "price": 99,
+      "heat": 1,
+      "tag": "brain freeze guaranteed"
+    },
+    {
+      "item no": 1003,
+      "item name": "Cosmic Cotton Candy Fries",
+      "price": 149,
+      "heat": 1,
+      "tag": "sweet & salty riot"
+    },
+    {
+      "item no": 1004,
+      "item name": "Neon Nacho Volcano",
+      "price": 199,
+      "heat": 4,
+      "tag": "erupts on arrival"
+    },
+    {
+      "item no": 1005,
+      "item name": "Glitter Ghost Pepper Wings",
+      "price": 279,
+      "heat": 5,
+      "tag": "sign a waiver"
+    },
+    {
+      "item no": 1006,
+      "item name": "Unicorn Milkshake Supreme",
+      "price": 179,
+      "heat": 1,
+      "tag": "tastes like a rainbow"
+    },
+    {
+      "item no": 1007,
+      "item name": "Midnight Mystery Mocha",
+      "price": 159,
+      "heat": 2,
+      "tag": "nobody knows what's in it"
+    },
+    {
+      "item no": 1008,
+      "item name": "Disco Donut Tower",
+      "price": 229,
+      "heat": 1,
+      "tag": "stacked 5 high"
+    }
+  ],
+  "orders": []
+}
